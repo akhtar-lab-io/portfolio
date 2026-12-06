@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio | M Akhtar Rayyan Surya</title>
+  <meta name="description" content="Portfolio mahasiswa Teknik Informatika UIN Sunan Gunung Djati Bandung yang tertarik pada data analyst dan business analyst.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#konten">Lewati ke konten</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#tentang" id="brand">NK</a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="Buka menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Navigasi utama">
+        <a href="#tentang">Tentang</a>
+        <a href="#karya">Karya</a>
+        <a href="#sertifikasi">Sertifikasi</a>
+        <a href="#keahlian">Keahlian</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten">
+    <!-- Perkenalan -->
+    <section class="hero" id="tentang">
+      <svg class="hero-chart" viewBox="0 0 1200 160" preserveAspectRatio="none" aria-hidden="true">
+        <path class="hero-chart-area" d="M0 160 L0 120 C120 110 180 70 300 84 C420 98 480 40 620 52 C760 64 820 24 960 34 C1060 41 1130 18 1200 10 L1200 160 Z"/>
+        <path class="hero-chart-line" pathLength="1" d="M0 120 C120 110 180 70 300 84 C420 98 480 40 620 52 C760 64 820 24 960 34 C1060 41 1130 18 1200 10"/>
+      </svg>
+
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-role" id="heroRole"></p>
+          <h1 id="heroName"></h1>
+          <p class="hero-tagline" id="heroTagline"></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#karya">Lihat karya</a>
+            <a class="btn btn-ghost" href="#kontak">Hubungi saya</a>
+          </div>
+        </div>
+
+        <div class="hero-photo media" id="heroPhoto"></div>
+      </div>
+    </section>
+
+    <!-- Karya -->
+    <section class="section" id="karya">
+      <div class="container">
+        <div class="section-head">
+          <h2>Karya</h2>
+          <p>Project yang pernah saya kerjakan.</p>
+        </div>
+        <div class="grid grid-projects" id="projectList"></div>
+      </div>
+    </section>
+
+    <!-- Sertifikasi -->
+    <section class="section section-alt" id="sertifikasi">
+      <div class="container">
+        <div class="section-head">
+          <h2>Sertifikasi</h2>
+          <p>Sertifikat yang sudah saya dapatkan.</p>
+        </div>
+        <div class="grid grid-certs" id="certList"></div>
+      </div>
+    </section>
+
+    <!-- Service & Skills -->
+    <section class="section" id="keahlian">
+      <div class="container">
+        <div class="section-head">
+          <h2>Service &amp; Skills</h2>
+          <p>Apa yang bisa saya bantu dan alat yang saya kuasai.</p>
+        </div>
+
+        <div class="skills-layout">
+          <div>
+            <h3>Service</h3>
+            <ul class="service-list" id="serviceList"></ul>
+          </div>
+          <div>
+            <h3>Skills</h3>
+            <div class="skill-groups" id="skillGroups"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section class="section section-alt" id="kontak">
+      <div class="container contact">
+        <div class="section-head">
+          <h2>Kontak</h2>
+          <p>Klik salah satu ikon untuk langsung terhubung dengan saya.</p>
+        </div>
+        <div class="contact-list" id="contactList"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> <span id="footerName"></span>. Mahasiswa Teknik Informatika, UIN Sunan Gunung Djati Bandung.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
